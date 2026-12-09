@@ -18,7 +18,7 @@ Start with the provided example. Adjust the controls and select **Update** to re
 
 ## Method
 
-Bayes’ rule divides the true-positive probability by the probability of any positive result. The simulated population uses a fixed seed so runs are reproducible.
+Bayes’ rule divides the probability of having the condition and receiving a given result by the probability of receiving that result. The lab shows both positive and negative posteriors. The simulated population uses a fixed seed so runs are reproducible.
 
 ## Verify
 
